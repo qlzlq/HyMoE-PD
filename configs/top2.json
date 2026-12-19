@@ -1,0 +1,66 @@
+{
+  "input": "hymoe/MOEData.xlsx",
+  "output_dir": "hymoe/top2",
+  "date_col": "Date",
+  "target_col": "FlowObs",
+  "weather_cols": [
+    "Precip",
+    "Temp",
+    "ET0"
+  ],
+  "expert_cols": [
+    "Hbv410x-0",
+    "Hbv410fx-1",
+    "Xaj410x-2",
+    "Xaj410fx-3"
+  ],
+  "history_len": 13,
+  "horizon": 1,
+  "hidden_size": 32,
+  "num_layers": 2,
+  "dropout": 0.2,
+  "batch_size": 64,
+  "learning_rate": 0.01,
+  "epochs": 100,
+  "patience": 15,
+  "top_k": 2,
+  "seed": 42,
+  "shap_samples": 100,
+  "cv_folds": 4,
+  "experiment_history_lens": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "experiment_hidden_sizes": [
+    32,
+    64
+  ],
+  "experiment_num_layers": [
+    1,
+    2
+  ],
+  "experiment_batch_sizes": [
+    32,
+    64
+  ],
+  "experiment_learning_rates": [
+    0.0001,
+    0.001,
+    0.01
+  ],
+  "experiment_epochs": 50,
+  "experiment_patience": 10
+}
