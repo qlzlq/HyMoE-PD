@@ -1,6 +1,6 @@
 # HyMoE-PD | Physics–data-driven mixture of experts for daily streamflow prediction
 
-We provide the research code accompanying **A physics–data-driven mixture-of-experts model for daily streamflow prediction**. Our framework combines flood-season and non-flood-season Xin’anjiang (XAJ) and HBV simulations with an LSTM gating network and sparse top-k weighting. We investigate the Lianjiang River basin using daily observations for 2017–2021.
+We provide the research code accompanying **A hybrid mixture-of-experts framework with LSTM-gated, seasonally calibrated hydrological models for daily streamflow prediction**. Our framework combines flood-season and non-flood-season Xin’anjiang (XAJ) and HBV simulations with an LSTM gating network and sparse top-k weighting. We investigate the Lianjiang River basin using daily observations for 2017–2021.
 
 ## Installation
 
